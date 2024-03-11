@@ -1,5 +1,7 @@
 This is a high level overview of how the bot's kernel is interacting with plugins.
 
+<img width="2058" alt="Bot's kernel example" src="https://github.com/rndquu/ubiquibot-kernel/assets/119500907/fafda229-1259-4cb2-ab48-351350290878">
+
 The [bot's kernel](https://github.com/ubiquity/ubiquibot-kernel) is a github app that listens on github events. On some github event the kernel runs "plugins" which are basically github actions ([example](https://github.com/ubiquibot/conversation-rewards)). Both [composite](https://docs.github.com/en/actions/creating-actions/creating-a-composite-action) and [js](https://docs.github.com/en/actions/creating-actions/creating-a-javascript-action) actions are supported.
 
 How it works:
